@@ -1,0 +1,11 @@
+#ifndef WISTAR_WGF_FONT_H
+#define WISTAR_WGF_FONT_H
+
+#define WGF_FONT_FIRST_CHAR 32u
+#define WGF_FONT_GLYPH_COUNT 95u
+#define WGF_FONT_WIDTH 12u
+#define WGF_FONT_HEIGHT 18u
+#define WGF_FONT_ADVANCE 12u
+#define WGF_FONT_LINE_HEIGHT 22u
+
+#endif

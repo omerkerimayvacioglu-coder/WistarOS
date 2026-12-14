@@ -1,0 +1,16 @@
+*.o
+*.d
+*.a
+*.elf
+*.bin
+*.iso
+*.img
+*.EFI
+*.sys
+*.log
+*.zip
+*.tmp
+boot/Limine-11.x-binary/
+.idea/
+.obsidian/
+.directory
